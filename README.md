@@ -20,6 +20,21 @@ Point a phone or laptop camera at yourself and train. It counts out loud, measur
 - **Proof:** the rep engine is tested on synthetic sets and on four real workout clips with hand-counted reps.
 - **[Try it in your browser](https://saga-of-thakar.github.io/countout/)**, no install and no account.
 
+### [callrec](https://github.com/saga-of-thakar/callrec): record a call on a Mac, as audio or video
+No driver, no admin rights, no bot in the meeting and no cloud. I built it for my own calls.
+
+- **The hard part:** three videos recorded only my wallpaper while the tool said all was well. It now checks that the picture is really in the file.
+- **[Why I built it, and the business case](https://github.com/saga-of-thakar/callrec/blob/main/docs/WHY.md)**
+
+### Smaller tools
+
+| Project | What it does |
+|---|---|
+| [YouTube context-aware transcripts](https://github.com/saga-of-thakar/youtube-context-transcripts) | Notes that include what was on the screen, and use it to correct the captions |
+| [GitHub reviewer](https://github.com/saga-of-thakar/github-reviewer) | Reads a profile the way a hiring leader does, and ranks what to fix |
+| [Desk hardware for Claude Code](https://github.com/saga-of-thakar/claude-desk-hardware) | A desk light that shows when an agent needs me, and an approve console still to be tested on real boards |
+| [Old Mac tune-up](https://github.com/saga-of-thakar/old-mac-tuneup) | A guide to making an older Intel Mac usable again |
+
 ## How I work
 
 - **Start from a real annoyance**, usually my own.
