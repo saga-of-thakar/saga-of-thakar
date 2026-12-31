@@ -7,9 +7,11 @@ I own product and P&L for ClearTax AI, which builds AI agents for enterprise fin
 ## What I have built
 
 ### [Claude agent skills](https://github.com/saga-of-thakar/claude-agent-skills): eight agents I run in daily life
-They file meeting notes to the CRM, chase open tasks, draft follow-ups and track my family's meals over WhatsApp. By mid-2026 the fleet had done about 3,900 runs, by my own count. Each one is a skill file you can adapt, with the story behind it.
+They file meeting notes to the CRM, chase open tasks, draft follow-ups and track my family's meals over WhatsApp. Each one is a skill file you can adapt, with the story behind it.
 
-- **The hard part:** keeping agents safe without watching them. State lives outside the agent, every run can repeat safely, and a person approves what goes to a customer.
+- **In use:** my agent history showed [roughly 3,900 runs](https://sagaofthakar.substack.com/p/four-agents-3900-runs) by June 2026. Four boring scheduled agents did most of them.
+- **What went wrong:** an autonomous agent I was trying out [approved a colleague's leave as me](https://sagaofthakar.substack.com/p/agent-approved-leave). I disconnected it that day.
+- **What I changed:** agents now start by proposing. They get caps per run, append-only writes and a small blast radius, and a person sends every outreach message.
 
 ### [CountOut](https://github.com/saga-of-thakar/countout): a workout coach that grades every rep
 Point a phone or laptop camera at yourself and train. It counts out loud, measures the depth of every squat, push-up and lunge, and shows you the reps to fix. The video never leaves your device.
@@ -25,6 +27,12 @@ Point a phone or laptop camera at yourself and train. It counts out loud, measur
 - **Test on the real thing.** My push-up counter passed every synthetic test, then counted 0 of 7 real ones.
 - **State the limits** in every README.
 
-## Writing and contact
+## Writing
 
-[Building Cool Agents with AI](https://sagaofthakar.substack.com) on Substack · [LinkedIn](https://www.linkedin.com/in/sagarthakar/)
+I write [Building Cool Agents with AI](https://sagaofthakar.substack.com) on Substack. Start with these:
+
+- [The day my agent approved a colleague's leave](https://sagaofthakar.substack.com/p/agent-approved-leave): the guardrails I use now
+- [4 agents, 3,900 runs: the boring ones win](https://sagaofthakar.substack.com/p/four-agents-3900-runs): what keeps a scheduled agent alive
+- [How I made AI actually use the web](https://sagaofthakar.substack.com/p/why-clicking-fails): lessons from months of browser automation
+
+Find me on [LinkedIn](https://www.linkedin.com/in/sagarthakar/).
