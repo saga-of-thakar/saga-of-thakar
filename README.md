@@ -6,6 +6,8 @@ I own product and P&L for ClearTax AI, which builds AI agents for enterprise fin
 
 **A work story:** [From the supplier's dispatch to the paid invoice](https://github.com/saga-of-thakar/saga-of-thakar/blob/main/case-studies/inward-goods-to-payables.md). How we joined e-way bills, e-invoices, SAP and FASTag toll data for a manufacturer, what we got wrong, and what stayed a prototype.
 
+**Award:** [IFTA Fintech Scaleup of the Year](https://youtu.be/ywL3gpLtTvk?t=2236), for the API and supply chain work at Clear.
+
 **Speaking:** co-presented [The Leaders' Guide to Agentic AI](https://www.linkedin.com/posts/sagarthakar_agenticai-cfo-financedataplatform-ugcPost-7459675348297908224-fLON/) at AWS Summit Bengaluru, April 2026, and closed with a live demo of an accounts payable app.
 
 ## What I have built
