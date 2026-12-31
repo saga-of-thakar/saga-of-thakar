@@ -4,6 +4,8 @@ I own product and P&L for ClearTax AI, which builds AI agents for enterprise fin
 
 **At work:** took ClearTax AI from zero to its first 5 customers, built the first products hands-on as a forward deployed engineer, then built the 5-member FDE team. The finance agents line went from 0 to $2M in India. Before that, founded ClearTax's vendor onboarding and KYC API business and scaled it to profitability. That code is private. What is here is my own work.
 
+**A work story:** [From the supplier's dispatch to the paid invoice](https://github.com/saga-of-thakar/saga-of-thakar/blob/main/case-studies/inward-goods-to-payables.md). How we joined e-way bills, e-invoices, SAP and FASTag toll data for a manufacturer, what we got wrong, and what stayed a prototype.
+
 **Speaking:** co-presented [The Leaders' Guide to Agentic AI](https://www.linkedin.com/posts/sagarthakar_agenticai-cfo-financedataplatform-ugcPost-7459675348297908224-fLON/) at AWS Summit Bengaluru, April 2026, and closed with a live demo of an accounts payable app.
 
 ## What I have built
@@ -22,18 +24,19 @@ Point a phone or laptop camera at yourself and train. It counts out loud, measur
 - **Proof:** the rep engine is tested on synthetic sets and on four real workout clips with hand-counted reps. I also used those clips for tuning, so it still needs testing on new people.
 - **[Try it in your browser](https://saga-of-thakar.github.io/countout/)**, no install and no account.
 
-### [callrec](https://github.com/saga-of-thakar/callrec): record a call on a Mac, as audio or video
-No driver, no admin rights, no bot in the meeting and no cloud. I built it for my own calls.
+### [calltape](https://github.com/saga-of-thakar/calltape): record a call on a Mac, then get the transcript
+Audio or video, with a transcript that keeps Hindi and English as they were spoken. No driver, no admin rights, no bot in the meeting and no cloud. I built it for my own calls.
 
 - **The hard part:** three videos recorded only my wallpaper while the tool said all was well. It now checks that the picture is really in the file.
-- **[Why I built it, and the business case](https://github.com/saga-of-thakar/callrec/blob/main/docs/WHY.md)**
+- **[Why I built it, and the business case](https://github.com/saga-of-thakar/calltape/blob/main/docs/WHY.md)**
 
 ### Smaller tools
 
 | Project | What it does |
 |---|---|
 | [YouTube context-aware transcripts](https://github.com/saga-of-thakar/youtube-context-transcripts) | Notes that include what was on the screen, and use it to correct the captions |
-| [GitHub reviewer](https://github.com/saga-of-thakar/github-reviewer) | Reads a profile the way a hiring leader does, and ranks what to fix |
+| [GitHub reviewer](https://github.com/saga-of-thakar/github-reviewer) | Reads a profile the way a hiring leader does, and ranks what to fix. Includes my hiring rubric and the [vibe coding round](https://github.com/saga-of-thakar/github-reviewer/blob/main/VIBE_ROUND.md) I designed. |
+| [make-video](https://github.com/saga-of-thakar/make-video) | Turns a short JSON file into an animated MP4 with music, drawn entirely by code |
 | [Desk hardware for Claude Code](https://github.com/saga-of-thakar/claude-desk-hardware) | A desk light that shows when an agent needs me, and an approve console still to be tested on real boards |
 | [Old Mac tune-up](https://github.com/saga-of-thakar/old-mac-tuneup) | A guide to making an older Intel Mac usable again |
 
